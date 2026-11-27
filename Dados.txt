@@ -1,0 +1,6 @@
+As bases de dados de acidentes em rodovias federais brasileiras foram da plataforma de Dados Abertos da PRF referente aos anos de 2007 a 2025.
+
+Link de acesso aos dados em 26/11/2026: 
+https://www.gov.br/prf/pt-br/acesso-a-informacao/dados-abertos/dados-abertos-da-prf
+
+Obs.: As bases originais de acidentes não foram gravadas no GitHub devido a restrições de espaço disponível para as gravações. 
